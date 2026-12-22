@@ -1,0 +1,45 @@
+# Janahan Thavendran
+
+> Senior Product Leader for Applied AI and payments, based in Dubai. Has built AI products since 2017, started as a software engineer, and still builds hands-on. Open to Product and Product & Technology roles in Dubai, UAE and remote.
+
+## Selected impact
+
+- 2x leads closed with a RAG sales assistant (Prodaptix client work, he owned the product)
+- 30–40% lower AI cost per conversation on the same assistant, through model routing and bounded context
+- $50M monthly GMV within 6 months from a PayFac launched from $0 (Delivery Hero company outcome, he led product strategy and launch)
+- 85% fewer payments that didn't match the books, with reconciliation built as a service (Delivery Hero)
+- 70% less refund processing time with an AI digital worker for refunds and chargebacks (Prodaptix client work)
+- ML recommendations raised order value 8% on a platform serving 8,000 merchants (TabSquare)
+
+## Experience
+
+- Jun 2024 – Nov 2026: Senior Technical Product Manager, AI & Platforms (contract), Prodaptix Ltd (UK), remote
+- Oct 2021 – May 2024: Lead Product Manager, Fintech & AI Recommendation, Delivery Hero Group, Singapore. Managed 10 people (6 PMs, 2 designers, 2 analysts) and co-owned the payments P&L across 10+ markets
+- Sep 2017 – Oct 2021: Senior Technical Product Manager, Core Platform, TabSquare AI, Singapore (acquired by Delivery Hero in 2021)
+- 2012 – 2017: Software engineering roles at Visni, XONT Software and 42Race
+
+## Expertise
+
+- Applied AI: evals and release gates, RAG, AI agents, MCP tool permissions, model routing, cost per conversation, human review
+- Payments: PayFac launch, routing across 20+ providers, reconciliation, settlement, fraud and disputes
+- Platforms: multi-tenant platforms, open APIs, developer portals, 50+ partner integrations
+
+## Education
+
+- MRes, Computer Science (AI & Machine Learning), University of Buckingham, in progress
+- BSc, Computer Programming, Western University, 2013
+
+## Open source
+
+- [MCP-ErrorShield](https://github.com/jana-han/MCP-ErrorShield): stdio proxy that turns MCP tool errors into steps an agent can act on
+- [payments-ops-mcp](https://github.com/jana-han/payments-ops-mcp): MCP server that reconciles ledger, payment provider and bank, triages chargebacks and never moves money
+
+## Links
+
+- [Profile](https://jana-han.github.io/): this site. The refund agent on the page is a made-up example, not client data
+- [Main site](https://janahan.io/): case studies and essays
+- [CV](https://janahan.io/cv)
+- [Essays](https://janahan.io/blog)
+- [LinkedIn](https://www.linkedin.com/in/tjanahan)
+- [GitHub](https://github.com/jana-han)
+- Email: hello@janahan.io
