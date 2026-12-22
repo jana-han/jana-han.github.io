@@ -47,7 +47,7 @@ p{margin:0;text-wrap:pretty}
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;padding-block:clamp(48px,8vw,96px)}
 .hero>div{display:grid;gap:24px}
 .role{font:500 1.25rem/1.4 var(--display)}
-.portrait{display:block;width:104px;height:104px;object-fit:cover;object-position:50% 22%;border-radius:50%;border:2px solid var(--line-strong)}
+.portrait{display:block;width:104px;height:104px;object-fit:cover;border-radius:50%;border:2px solid var(--line-strong)}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1px solid var(--line-strong);border-radius:8px;font:500 1rem var(--display);text-decoration:none}
 .btn:hover{border-color:var(--accent);color:var(--ink)}
